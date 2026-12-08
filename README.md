@@ -11,10 +11,10 @@ Superstore orders dataset (Kaggle): 10,194 orders over the period of 3years (202
 Excel: Power Query, PivotTables, Pivot Charts, Slicers, Calculated fields
 
 ## Data Cleaning
-- **Checked for blanks
-- **Confirmed the data types in each column
-- **Added helper columns: Year, Month, Ship Days, Profit Margin, Discount Band
-- **Calculated Margin as Profits/Sales. 
+- Checked for blanks
+- Confirmed the data types in each column
+- Added helper columns: Year, Month, Ship Days, Profit Margin, Discount Band
+- Calculated Margin as Profits/Sales. 
 
 ## Dashboard
 ![Dashboard](dashboard.png)
