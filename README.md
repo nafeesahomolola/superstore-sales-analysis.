@@ -28,6 +28,6 @@ Total Sales: $2.3M | Total Profit: $292K | Margin: 12.6%
 4. Loss-making states are discount problems. In Texas, Ohio, Illinois and Pennsylvania, orders are discounted over 20% (about 58% off on average)
 5. The top customer loses money. About 94% of his purchases were discounted above 20%. Our most profitable customers buy mostly at full price
 
-## Recommendations
+## Recommendation
 - Cap discounts at 20%, and lower for Tables, Supplies and Storage
 
