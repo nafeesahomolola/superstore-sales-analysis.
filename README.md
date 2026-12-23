@@ -17,8 +17,7 @@ Excel: Power Query, PivotTables, Pivot Charts, Slicers, Calculated fields
 - Calculated Margin as Profits/Sales. 
 
 ## Dashboard
-![Dashboard](dashboard.png)
-
+![Dashboard](superstore_sales_analysis/dashboard.png)
 Total Sales: $2.3M | Total Profit: $292K | Margin: 12.6%
 
 ## Key Insights
